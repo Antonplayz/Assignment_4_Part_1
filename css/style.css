@@ -1,0 +1,44 @@
+form {
+    border: 2px solid black;
+    width:15%;
+    padding:10px;
+    margin:10px;
+    box-sizing:border-box;
+    min-width:fit-content;
+}
+
+input {
+    width:90%;
+}
+
+table {
+    border: 3px solid black;
+    margin:2px;
+    padding:3px;
+}
+
+td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+table tr:nth-child(1) {
+    top: 0;
+    position:sticky;
+    color:white;
+    background-color:black;
+}
+
+table td:nth-child(1) {
+    left:0;
+    position:sticky;
+    color:white;
+    background-color:black;
+}
+
+label.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
